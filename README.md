@@ -117,4 +117,4 @@ If you are in the EEA, you have additional rights:
 - Right to object to processing
 - Right to withdraw consent
 
-To exercise these rights, contact us at robinsnyders@gmail.com
+To exercise these rights, contact us at info@snyders.xyz
