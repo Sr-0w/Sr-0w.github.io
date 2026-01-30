@@ -86,7 +86,7 @@ We may update this Privacy Policy from time to time. Changes will be posted with
 
 If you have questions about this Privacy Policy, please contact us:
 
-**Email:** robinsnyders@gmail.com
+**Email:** info@snyders.xyz
 
 ---
 
